@@ -1,10 +1,12 @@
-Library programme. See if someone has a book out and what books someone has. My school Librarian is the stakeholder
+A Library programme where can lend a book out, see if a book is being lent, who has what books lent out. My school Librarian is the stakeholder
 
 ## Data Input
 Who is getting what book
 What book has been issued out
 ## Data Ouput
 What book has been issued out and by who. 
+## Data Storage
+In a txt file, 
 ## Would be Nice
 Person Information. 
 1. Name  
