@@ -1,5 +1,5 @@
-# June 6-9
-## What I did
+## June 6-9
+### What I did
 I have made a person and a book class that are used in the main file to get information on it. Using the classes constructer hard coded values in to make sure that it works how intended.
 
 ![image](https://user-images.githubusercontent.com/105176726/173980433-2aedc313-fcf2-4a3b-b55e-1909e38a9a86.png)
