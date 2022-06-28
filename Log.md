@@ -11,7 +11,9 @@ Met with school librarian
 
 ## June 17-23
 ### What I did
-I have added two hashmaps, one the key is the book ISBN num and the person ID num is the value and the other key is the person name and the value book name. This helps so that the book and person can be linked to both and be correct
+I have added two hashmaps, one the key is the book ISBN num and the person ID num is the value and the other key is the person name and the value book name. This helps so that the book and person can be linked to both and be correct. 
 ![image](https://user-images.githubusercontent.com/105176726/175194939-a50b7638-99b8-4937-a598-445d1ccf464e.png)
 ![image](https://user-images.githubusercontent.com/105176726/175195773-13388ee9-b706-4297-8f9c-a3dc8c533df5.png)
+
+## June 24-30
 
