@@ -16,11 +16,13 @@ I have added two hashmaps, one the key is the book ISBN num and the person ID nu
 ![image](https://user-images.githubusercontent.com/105176726/175195773-13388ee9-b706-4297-8f9c-a3dc8c533df5.png)
 
 ## June 24-30
-I made a txt file and in the main file made a read and show file, so that the data can be read from where it is stored. When shows what in it prints correctly and how entered in correct order
+I made a txt file and in the main file made a read and show file, so that the data can be read from where it is stored. When shows what in it prints correctly and how entered in correct order. I have started to write a method that lets me add a person into the txt file when running the program so that the data dosent have to be entered through the txt file. Having the txt file to store the data instead of it being in the code is better as if there is a large number of either books or people it would be long and annoying to go through, having the txt file makes it easier to sort thorugh as well as using, adding, deleting any of the data.
+
 ![image](https://user-images.githubusercontent.com/105176726/176778887-15094e86-f91f-43c6-b9d4-64253bedf80b.png)
 ![image](https://user-images.githubusercontent.com/105176726/176779917-36f42aa8-a42f-45d5-ba94-5b261381b3aa.png)
 
 Had some errors, the first was some capital letters were in wrong places. When trying to read file it came witht the error that the file wasnt found, to fix this I had to change the data file location 
+
 ![image](https://user-images.githubusercontent.com/105176726/176777892-f95305a1-b7d2-472f-9819-a5af35d9c21a.png)
 
 
