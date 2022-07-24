@@ -21,8 +21,17 @@ I made a txt file and in the main file made a read and show file, so that the da
 ![image](https://user-images.githubusercontent.com/105176726/176778887-15094e86-f91f-43c6-b9d4-64253bedf80b.png)
 ![image](https://user-images.githubusercontent.com/105176726/176779917-36f42aa8-a42f-45d5-ba94-5b261381b3aa.png)
 
-Had some errors, the first was some capital letters were in wrong places. When trying to read file it came witht the error that the file wasnt found, to fix this I had to change the data file location 
+Had some errors, the first was some capital letters were in wrong places. When trying to read file it came with the error that the file wasnt found, to fix this I had to change the data file location 
 
 ![image](https://user-images.githubusercontent.com/105176726/176777892-f95305a1-b7d2-472f-9819-a5af35d9c21a.png)
+## July 15-22
+Made a method where it adds a book to the book txt file so can add new books without manually adding the data and a method basically the same for adding a person to the person txt file. First doing it by having the data hardcoded to make sure that it workedm then changed it so asked what data want to add. I then did the same to the person method and added a read Long so cold get the ISBN
+
+I tested it to make sure that it prints into the txt file using hard codded data before making it so it asks what to enter incase any issues. When ran the file it siad that it was appened but it wasnt in the txt file. I put the catch  with the IO Exception in the right place and closed the writers, and I also had to change how the data was put in as there were no commas so when it was trying to read the file it was just one long instead of being seperated.
+![image](https://user-images.githubusercontent.com/105176726/179439454-5490a6c8-6dba-4965-b434-a09596743356.png)
+I then made it so it asks what info to append to the person file but came with the error when read it and in the txt file and had the arraylist and the info isnt seperated so it wasnt able to read the file.I added in the commas and put ln in after the first print which then made it print on the wrong line so I put it on the last line.
+![image](https://user-images.githubusercontent.com/105176726/179879026-1d21ad36-6ba2-4749-8356-894866908803.png)
+![image](https://user-images.githubusercontent.com/105176726/179879291-c12e6aa5-c958-4ac2-be56-441c11054110.png)
+
 
 
