@@ -32,6 +32,6 @@ I tested it to make sure that it prints into the txt file using hard codded data
 I then made it so it asks what info to append to the person file but came with the error when read it and in the txt file and had the arraylist and the info isnt seperated so it wasnt able to read the file.I added in the commas and put ln in after the first print which then made it print on the wrong line so I put it on the last line.
 ![image](https://user-images.githubusercontent.com/105176726/179879026-1d21ad36-6ba2-4749-8356-894866908803.png)
 ![image](https://user-images.githubusercontent.com/105176726/179879291-c12e6aa5-c958-4ac2-be56-441c11054110.png)
-
+![image](https://user-images.githubusercontent.com/105176726/180667726-d9b21451-26f3-4fce-9ad4-0ec41b28c41a.png)
 
 
