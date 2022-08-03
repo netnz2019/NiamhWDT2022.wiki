@@ -37,6 +37,5 @@ I then made it so it asks what info to append to the person file but came with t
 ![image](https://user-images.githubusercontent.com/105176726/179879291-c12e6aa5-c958-4ac2-be56-441c11054110.png)
 ![image](https://user-images.githubusercontent.com/105176726/180667726-d9b21451-26f3-4fce-9ad4-0ec41b28c41a.png)
 ## July 28 - August 4
-Made a lending method with the two hashmaps, changed the hashmaps to both hold a integer then a string. 
-When going through the method asks the info then puts to hashmap then prints out. But dosent stay the next time
+Made a lending method with the two hashmaps, changed the hashmaps to both hold a integer then a string. When going through the method asks the info then puts to hashmap then prints out, but it dosent stay the next time it goes through.
 
