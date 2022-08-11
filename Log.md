@@ -36,6 +36,8 @@ I then made it so it asks what info to append to the person file but came with t
 ![image](https://user-images.githubusercontent.com/105176726/179879026-1d21ad36-6ba2-4749-8356-894866908803.png)
 ![image](https://user-images.githubusercontent.com/105176726/179879291-c12e6aa5-c958-4ac2-be56-441c11054110.png)
 ![image](https://user-images.githubusercontent.com/105176726/180667726-d9b21451-26f3-4fce-9ad4-0ec41b28c41a.png)
-## July 28 - August 4
-Made a lending method with the two hashmaps, changed the hashmaps to both hold a integer then a string. When going through the method asks the info then puts to hashmap then prints out, but it dosent stay the next time it goes through. I have moved the hashmaps to the public class and made it a private static
+## July 28 - August 5
+Made a lending method with the two hashmaps, changed the hashmaps to both hold a integer then a string. When going through the method asks the info then puts to hashmap then prints out, but it dosent stay the next time it goes through. I have moved the hashmaps to the public class and made it a private static. Need to make it so dosent duplicate and put a array list for book id with person
+![image](https://user-images.githubusercontent.com/105176726/183512152-356a51a5-930e-498e-a3b6-21a3cf1c4227.png)
+
 
