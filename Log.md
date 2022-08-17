@@ -40,4 +40,5 @@ I then made it so it asks what info to append to the person file but came with t
 Made a lending method with the two hashmaps, changed the hashmaps to both hold a integer then a string. When going through the method asks the info then puts to hashmap then prints out, but it dosent stay the next time it goes through. I have moved the hashmaps to the public class and made it a private static. Need to make it so dosent duplicate and put a array list for book id with person
 ![image](https://user-images.githubusercontent.com/105176726/183512152-356a51a5-930e-498e-a3b6-21a3cf1c4227.png)
 ##August 11- 19
-Started on the GUI, have added 3 tabs so can do different actions and be more accessible
+Started on the GUI, have added 3 tabs so can do different actions and be more accessible. 
+![image](https://user-images.githubusercontent.com/105176726/185237392-5a30553b-132c-4fa4-b4b9-8c89b8e04af2.png)
