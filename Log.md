@@ -43,9 +43,9 @@ Made a lending method with the two hashmaps, changed the hashmaps to both hold a
 ![image](https://user-images.githubusercontent.com/105176726/185240179-1dc6e7fb-4253-43cc-a61a-fc3501f51fbb.png)
 
 ## August 11- 19
-Started on the GUI, have added 3 tabs so can do different actions and be more accessible. Have put lables, buttons, and text fields in the tabs 
+Started on the GUI, have added 3 tabs so can do different actions and be more accessible. Have put lables, buttons, and text fields in the tabs, added arraylists and hashmaps into the code
 ![image](https://user-images.githubusercontent.com/105176726/185239957-204c2ef1-e07d-46e2-b4fd-da9ce8eba5ce.png)
 
 ![image](https://user-images.githubusercontent.com/105176726/185237392-5a30553b-132c-4fa4-b4b9-8c89b8e04af2.png)
 ## August 20-27
-Put the code in actions for the actions and made it so it can run
+Put the code in for the show info for book and person and made it so it can run
