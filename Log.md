@@ -49,3 +49,4 @@ Started on the GUI, have added 3 tabs so can do different actions and be more ac
 ![image](https://user-images.githubusercontent.com/105176726/185237392-5a30553b-132c-4fa4-b4b9-8c89b8e04af2.png)
 ## August 20-27
 Put the code in for the show info for book and person and made it so it can run
+![image](https://user-images.githubusercontent.com/105176726/186784855-deaffa51-fd31-4621-9bee-02733ab30004.png)
