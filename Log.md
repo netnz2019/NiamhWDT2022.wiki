@@ -45,8 +45,11 @@ Made a lending method with the two hashmaps, changed the hashmaps to both hold a
 ## August 11- 19
 Started on the GUI, have added 3 tabs so can do different actions and be more accessible. Have put lables, buttons, and text fields in the tabs, added arraylists and hashmaps into the code
 ![image](https://user-images.githubusercontent.com/105176726/185239957-204c2ef1-e07d-46e2-b4fd-da9ce8eba5ce.png)
+Shown the stake holder the GU
 
 ![image](https://user-images.githubusercontent.com/105176726/185237392-5a30553b-132c-4fa4-b4b9-8c89b8e04af2.png)
 ## August 20-27
-Put the code in for the show info for book and person and made a new class so the GUI can run
+Put the code in for the show info for book and person and made a new class so the GUI can run. When it ran it came to an error that it couldn't find the class, the spelling was wrong Gui was in capital but the class was not named with capital
 ![image](https://user-images.githubusercontent.com/105176726/186784855-deaffa51-fd31-4621-9bee-02733ab30004.png)
+## August 28 - July 3
+Added the text files into the GUI code so that when show info is run it prints out the stored information
