@@ -49,7 +49,12 @@ Shown the stake holder the GU
 
 ![image](https://user-images.githubusercontent.com/105176726/185237392-5a30553b-132c-4fa4-b4b9-8c89b8e04af2.png)
 ## August 20-27
-Put the code in for the show info for book and person and made a new class so the GUI can run. When it ran it came to an error that it couldn't find the class, the spelling was wrong Gui was in capital but the class was not named with capital
+Put the code in for the show info for book and person that prints out what is in the txt files. Made a new class so the GUI can run. When it ran it came to an error that it couldn't find symbol.
+
+![image](https://user-images.githubusercontent.com/105176726/188334562-38d46744-6a7a-44bd-8016-d227fca9afe3.png)
 ![image](https://user-images.githubusercontent.com/105176726/186784855-deaffa51-fd31-4621-9bee-02733ab30004.png)
 ## August 28 - September 3
-Added the text files into the GUI code so that when show info is run it prints out the stored information. Changed some buttons around, added in the addBook and addPerson methods, used text fields to get the input from the GUI. Changed the ISBN to a string, and made a try and catch for the IOException as the method outside of the action performed needs it as it is writing to the txt file
+Fixed the error, the spelling for the class had capitals when the GUI class dosnet have capitals. Added the text files into the GUI code so that when show info is run it prints out the stored information. Changed some buttons around, added in the addBook and addPerson methods, used text fields to get the input from the GUI. Changed the ISBN to a string, and made a try and catch for the IOException as the method outside of the action performed needs it as it is writing to the txt file
+
+![image](https://user-images.githubusercontent.com/105176726/188334527-5f6c5efc-0097-4644-a3b6-ae6c953782c2.png)
+## September 4 - 10
