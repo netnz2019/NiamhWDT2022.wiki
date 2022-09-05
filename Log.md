@@ -58,3 +58,6 @@ Fixed the error, the spelling for the class had capitals when the GUI class dosn
 
 ![image](https://user-images.githubusercontent.com/105176726/188334527-5f6c5efc-0097-4644-a3b6-ae6c953782c2.png)
 ## September 4 - 10
+When run the file an error comes up, tested and when get rid of readFileBook it works. Went to the txt files and there were gaps, got rid of and it fixed itself.
+![image](https://user-images.githubusercontent.com/105176726/188335248-5ce2d4bb-4068-4327-a3c9-325495d5a6f1.png)
+
