@@ -57,7 +57,10 @@ Put the code in for the show info for book and person that prints out what is in
 Fixed the error, the spelling for the class had capitals when the GUI class dosnet have capitals. Added the text files into the GUI code so that when show info is run it prints out the stored information. Changed some buttons around, added in the addBook and addPerson methods, used text fields to get the input from the GUI. Changed the ISBN to a string, and made a try and catch for the IOException as the method outside of the action performed needs it as it is writing to the txt file
 
 ![image](https://user-images.githubusercontent.com/105176726/188334527-5f6c5efc-0097-4644-a3b6-ae6c953782c2.png)
+
+### StakeHolder
+Move the buttons to under the text fields and change the text on the button to understand what the button actually does. Space out the text more so the questions and answering are eaiser to read and flow more. 
 ## September 4 - 10
 When run the file an error comes up, tested and when get rid of readFileBook it works. Went to the txt files and there were gaps, got rid of and it fixed itself. Added the lending method and used the text fields to get the data and the button to run the method. Added comments to say what is happening
 ![image](https://user-images.githubusercontent.com/105176726/188335248-5ce2d4bb-4068-4327-a3c9-325495d5a6f1.png)
-
+### StakeHolder
