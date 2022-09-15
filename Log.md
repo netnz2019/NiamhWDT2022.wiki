@@ -28,7 +28,7 @@ Had some errors, the first was some capital letters were in wrong places. When t
 
 ![image](https://user-images.githubusercontent.com/105176726/176777892-f95305a1-b7d2-472f-9819-a5af35d9c21a.png)
 ## July 15-22
-Made a method where it adds a book to the book txt file so can add new books without manually adding the data and a method basically the same for adding a person to the person txt file. First doing it by having the data hardcoded to make sure that it workedm then changed it so asked what data want to add. I then did the same to the person method and added a read Long so cold get the ISBN
+Made a method where it adds a book to the book txt file so can add new books without manually adding the data and a method basically the same for adding a person to the person txt file. First doing it by having the data hardcoded to make sure that it worked then changed it so asked what data want to add. I then did the same to the person method and added a read Long so cold get the ISBN
 
 I tested it to make sure that it prints into the txt file using hard codded data before making it so it asks what to enter incase any issues. When ran the file it siad that it was appened but it wasnt in the txt file. I put the catch  with the IO Exception in the right place and closed the writers, and I also had to change how the data was put in as there were no commas so when it was trying to read the file it was just one long instead of being seperated.
 ![image](https://user-images.githubusercontent.com/105176726/179439454-5490a6c8-6dba-4965-b434-a09596743356.png)
@@ -59,8 +59,22 @@ Fixed the error, the spelling for the class had capitals when the GUI class dosn
 ![image](https://user-images.githubusercontent.com/105176726/188334527-5f6c5efc-0097-4644-a3b6-ae6c953782c2.png)
 
 ### StakeHolder
-Move the buttons to under the text fields and change the text on the button to understand what the button actually does. Space out the text more so the questions and answering are eaiser to read and flow more. 
+- Move the buttons to under the text fields and change the text on the button to understand what the button actually does. 
+- Space out the text more so the questions and answering are eaiser to read and flow more. As well as so the text fields and the questions match up so the right data is being entered into the right text field
+
 ## September 4 - 10
 When run the file an error comes up, tested and when get rid of readFileBook it works. Went to the txt files and there were gaps, got rid of and it fixed itself. Added the lending method and used the text fields to get the data and the button to run the method. Added comments to say what is happening
 ![image](https://user-images.githubusercontent.com/105176726/188335248-5ce2d4bb-4068-4327-a3c9-325495d5a6f1.png)
+![image](https://user-images.githubusercontent.com/105176726/189550405-ab5ce9ed-4ea7-4efd-b40b-21fa61b0177d.png)
+
 ### StakeHolder
+- When running the lending method and the hashmaps print out add a description when printed so know which one is which. 
+- The text fields do not have words in that the stakeholder understands, change them so that is simple like Enter Name for when a name is needed.
+
+## September 12 - 17
+When the lending method runs it would add the book id to the person map even if the book was with someone else and the book map would say it is with the new person but not the old in book map but still would in person map. I added a remove bookIdNum so that it removes the id number if it is in the person map but does nothing if there isnt. I have also started to put an arraylsit in the person map so that a person can have multiple books at once, but when I got it working it wasnt working how I intended. This arraylist is connected to every value in the hashmap instead of having seperate ones for each person ID numbers.
+![image](https://user-images.githubusercontent.com/105176726/190506411-93d4f17b-5b46-4a69-a668-d248c69bf67b.png)
+![image](https://user-images.githubusercontent.com/105176726/190526113-f0b6e125-d070-41f7-8834-69a65cc55674.png)
+
+### StakeHolder
+- The outputs from the GUI like show book or person doesnt print onto the GUI but rather the program output. Make it so that it prints onto the GUI
