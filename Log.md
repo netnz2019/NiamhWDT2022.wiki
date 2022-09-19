@@ -45,7 +45,7 @@ Made a lending method with the two hashmaps, changed the hashmaps to both hold a
 ## August 11- 19
 Started on the GUI, have added 3 tabs so can do different actions and be more accessible. Have put lables, buttons, and text fields in the tabs, added arraylists and hashmaps into the code
 ![image](https://user-images.githubusercontent.com/105176726/185239957-204c2ef1-e07d-46e2-b4fd-da9ce8eba5ce.png)
-Shown the stake holder the GU
+Shown the stake holder the GUI
 
 ![image](https://user-images.githubusercontent.com/105176726/185237392-5a30553b-132c-4fa4-b4b9-8c89b8e04af2.png)
 ## August 20-27
@@ -63,9 +63,15 @@ Fixed the error, the spelling for the class had capitals when the GUI class dosn
 - Space out the text more so the questions and answering are eaiser to read and flow more. As well as so the text fields and the questions match up so the right data is being entered into the right text field
 
 ## September 4 - 10
-When run the file an error comes up, tested and when get rid of readFileBook it works. Went to the txt files and there were gaps, got rid of and it fixed itself. Added the lending method and used the text fields to get the data and the button to run the method. Added comments to say what is happening
+When run the file an error comes up, tested and when get rid of readFileBook it works. Went to the txt files and there were gaps, got rid of and it fixed itself. Added the lending method and used the text fields to get the data and the button to run the method. Added comments to say what is happening.
 ![image](https://user-images.githubusercontent.com/105176726/188335248-5ce2d4bb-4068-4327-a3c9-325495d5a6f1.png)
 ![image](https://user-images.githubusercontent.com/105176726/189550405-ab5ce9ed-4ea7-4efd-b40b-21fa61b0177d.png)
+
+When the lending is printed out added Person Map and Book Map before the maps are printed out so that so that understand what is printed out
+![image](https://user-images.githubusercontent.com/105176726/190935844-7a3d1f2a-c5f5-49cf-a120-258e5fbe090f.png)
+Made it so that the text fields have simple short text inside so that the user understands what is needed in that field. Between the text fields and the lables added more space so that what is read from the labels is easier to read and know for sure what text field to put the asnwer in. Also moved the button so it is under all the lables and text fields on the panels and have the text on the button to have what the action is, like add book.
+![image](https://user-images.githubusercontent.com/105176726/190936025-1eaf6762-d0f8-40a1-be49-f5bc35570c9d.png)
+
 
 ### StakeHolder
 - When running the lending method and the hashmaps print out add a description when printed so know which one is which. 
