@@ -87,7 +87,18 @@ When the lending method runs it would add the book id to the person map even if 
 
 ## September 19 - 24
 Made a method that sees if the book id number entered when lending is a valid id number. When I ran the program it kept going when the id number is valid and to fix this if the number is valid it stops the for loop with a break. Did the same with the person id numbers and made a sepreate method to make sure it worked the same. I then added the person method to the book so that it runs at once and added the lending into the new method so that if both the book and person id numbers have people associated with them.
-![image](https://user-images.githubusercontent.com/105176726/191141664-8b4a79ce-95e4-4740-9aa6-f70b52b2ac05.png)
 
 ![image](https://user-images.githubusercontent.com/105176726/191141626-f4f51e6c-146c-4f31-b3a6-7f95b6ad0991.png)
+Did some testing and when added person or book, and then showed it didnt show the new entry which is meant to be 6:Jazz Smith
+![image](https://user-images.githubusercontent.com/105176726/191683663-4bdfdc3a-4f56-4911-a46d-08f0cf1545e8.png)
 
+To the add methods for both book and person added a line wich takes the data entered from the user and adds it to the arraylist using the class 
+![image](https://user-images.githubusercontent.com/105176726/191686515-97074384-b79e-4936-be3d-16cb0e203edc.png)
+
+From feedback from stakeholder have made it so that text fields for entering data in the GUI is longer and the buttons line up. Also changed the word 'person' to 'borrower' as person can refer to differnt meanings. 
+
+### StakeHolder
+* text field longer
+* have it so you dont enter the id number it does it automatically
+* Change person to borrower
+* When the show book is printed out have it so that there is a preffix and have the ID number at the beginning
