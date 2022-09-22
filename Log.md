@@ -86,7 +86,7 @@ When the lending method runs it would add the book id to the person map even if 
 - The outputs from the GUI like show book or person doesnt print onto the GUI but rather the program output. Make it so that it prints onto the GUI
 
 ## September 19 - 24
-Made a method that sees if the id number entered when lending is a valid number. When I ran the program it kept going when the id number is valid and to fix this if the number is valid it stops the for loop with a break
+Made a method that sees if the book id number entered when lending is a valid id number. When I ran the program it kept going when the id number is valid and to fix this if the number is valid it stops the for loop with a break. Did the same with the person id numbers and made a sepreate method to make sure it worked the same. I then added the person method to the book so that it runs at once and added the lending into the new method so that if both the book and person id numbers have people associated with them.
 ![image](https://user-images.githubusercontent.com/105176726/191141664-8b4a79ce-95e4-4740-9aa6-f70b52b2ac05.png)
 
 ![image](https://user-images.githubusercontent.com/105176726/191141626-f4f51e6c-146c-4f31-b3a6-7f95b6ad0991.png)
