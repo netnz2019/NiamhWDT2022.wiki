@@ -97,8 +97,15 @@ To the add methods for both book and person added a line wich takes the data ent
 
 From feedback from stakeholder have made it so that text fields for entering data in the GUI is longer and the buttons line up. Also changed the word 'person' to 'borrower' as person can refer to differnt meanings. 
 
+When I first did set text so that data will print onto the GUI it was only doing the last action as it was in a for loop. So I put the code on one line and changed it to append where it then printed on massive line so added a \n so it prints on a new line and then added in the list of details and did the same so the first name would print on new line
+
+![image](https://user-images.githubusercontent.com/105176726/191844167-789e1c5a-6105-4631-8ed4-d7cc415f0bba.png)
+![image](https://user-images.githubusercontent.com/105176726/191920994-2bd55d47-b197-44ed-9b8a-e26e006c852a.png)
+![image](https://user-images.githubusercontent.com/105176726/192073390-15ac2bc0-b978-40dc-918c-11e5cafa775c.png)
+
 ### StakeHolder
-* text field longer
-* have it so you dont enter the id number it does it automatically
+* Text fields longer
+* When adding a new person or book have it so you dont enter the id number rather it does it automatically
 * Change person to borrower
 * When the show book is printed out have it so that there is a preffix and have the ID number at the beginning
+* Add spaces between each book when show the list
