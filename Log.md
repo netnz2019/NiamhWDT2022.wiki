@@ -137,3 +137,6 @@ When a user enters the data do not want integers in the strings, so after it che
 ![image](https://user-images.githubusercontent.com/105176726/196841464-c20fdd0c-3c34-4fa5-97e3-84d438cd8a01.png)
 
 When the user is lending and returning the books they can only enter digits, so instead of the error happening did a try and catch with the integers, and also that when a letter is entered a pop up box appears saying that only digits are allowed
+
+### StakeHolder
+* When entering a person the first letter should be capital
