@@ -138,5 +138,7 @@ When a user enters the data do not want integers in the strings, so after it che
 
 When the user is lending and returning the books they can only enter digits, so instead of the error happening did a try and catch with the integers, and also that when a letter is entered a pop up box appears saying that only digits are allowed
 
+From stakeholder feedback have added in when you add a person that when the data for both first and last name is valid (between 1-50 and letters only) that it makes the first letter of both an uppercase.
+
 ### StakeHolder
 * When entering a person the first letter should be capital
