@@ -79,6 +79,7 @@ Made it so that the text fields have simple short text inside so that the user u
 
 ## September 12 - 17
 When the lending method runs it would add the book id to the person map even if the book was with someone else and the book map would say it is with the new person but not the old in book map but still would in person map. I added a remove bookIdNum so that it removes the id number if it is in the person map but does nothing if there isnt. I have also started to put an arraylsit in the person map so that a person can have multiple books at once, but when I got it working it wasnt working how I intended. This arraylist is connected to every value in the hashmap instead of having seperate ones for each person ID numbers. Need to make it that when lending person and books it only acccepts digits that are allocated to a person.
+
 ![image](https://user-images.githubusercontent.com/105176726/190506411-93d4f17b-5b46-4a69-a668-d248c69bf67b.png)
 ![image](https://user-images.githubusercontent.com/105176726/190526113-f0b6e125-d070-41f7-8834-69a65cc55674.png)
 
@@ -89,13 +90,16 @@ When the lending method runs it would add the book id to the person map even if 
 Made a method that sees if the book id number entered when lending is a valid id number. When I ran the program it kept going when the id number is valid and to fix this if the number is valid it stops the for loop with a break. Did the same with the person id numbers and made a sepreate method to make sure it worked the same. I then added the person method to the book so that it runs at once and added the lending into the new method so that if both the book and person id numbers have people associated with them.
 
 ![image](https://user-images.githubusercontent.com/105176726/191141626-f4f51e6c-146c-4f31-b3a6-7f95b6ad0991.png)
+
 Did some testing and when added person or book, and then showed it didnt show the new entry which is meant to be 6:Jazz Smith
+
 ![image](https://user-images.githubusercontent.com/105176726/191683663-4bdfdc3a-4f56-4911-a46d-08f0cf1545e8.png)
 
 To the add methods for both book and person added a line wich takes the data entered from the user and adds it to the arraylist using the class 
+
 ![image](https://user-images.githubusercontent.com/105176726/191686515-97074384-b79e-4936-be3d-16cb0e203edc.png)
 
-From feedback from stakeholder have made it so that text fields for entering data in the GUI is longer and the buttons line up. Also changed the word 'person' to 'borrower' as person can refer to differnt meanings. 
+From feedback from stakeholder have made it so that text fields for entering data in the GUI is longer and the buttons line up. Also changed the word 'person' to 'borrower' as person can refer to differnt meanings. Also made it so that the id numbers for the person and the book are automatically entered in, this means that the user does not re add or miss a number by accident which the stakeholder suggested. Between each line when the book is printed out there is a gap, also put the id first with the prefix infront.
 
 When I first did set text so that data will print onto the GUI it was only doing the last action as it was in a for loop. So I put the code on one line and changed it to append where it then printed on massive line so added a \n so it prints on a new line and then added in the list of details and did the same so the first name would print on new line
 
@@ -107,5 +111,11 @@ When I first did set text so that data will print onto the GUI it was only doing
 * Text fields longer
 * When adding a new person or book have it so you dont enter the id number rather it does it automatically
 * Change person to borrower
-* When the show book is printed out have it so that there is a preffix and have the ID number at the beginning
+* When the show book is printed out have it so that there is a prefix and have the ID number at the beginning
 * Add spaces between each book when show the list
+
+## October 17 - 22
+Made limits when adding a person or book so that the length is more than 2 and less than 50. This means that nothing is put in by accident or too much either. When it is outside of the limit a pop up box shows up say that there are too many charcters. For the isbn the limit is 13 digits and a pop up box shows up saying this. When first tested it when the pop up box showed up it still add the person or book to the text file. So to fix this made a boolean statement that is false that changes to true when the data is inside the limits, this lets the add book or person run fully so only when are all true it appends to the text file.
+
+![image](https://user-images.githubusercontent.com/105176726/196636500-dbc54264-de0f-46ad-b053-defd09ef98c3.png)
+![image](https://user-images.githubusercontent.com/105176726/196636188-f3ae03ba-d169-4564-82b6-40df8389686e.png)
