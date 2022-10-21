@@ -66,6 +66,8 @@ Put the code in for the show info for book and person that prints out what is in
 Fixed the error, the spelling for the class had capitals when the GUI class dosnet have capitals. Added the text files into the GUI code so that when show info is run it prints out the stored information. Changed some buttons around, added in the addBook and addPerson methods, used text fields to get the input from the GUI. Changed the ISBN to a string, and made a try and catch for the IOException as the method outside of the action performed needs it as it is writing to the txt file
 
 ![image](https://user-images.githubusercontent.com/105176726/188334527-5f6c5efc-0097-4644-a3b6-ae6c953782c2.png)
+![image](https://user-images.githubusercontent.com/105176726/197099423-6164cae2-55ef-4789-af45-48cd3dae37a8.png)
+
 
 ### StakeHolder
 - Move the buttons to under the text fields and change the text on the button to understand what the button actually does. 
