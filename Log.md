@@ -56,6 +56,9 @@ Started on the GUI, have added 3 tabs so can do different actions and be more ac
 Shown the stake holder the GUI
 
 ![image](https://user-images.githubusercontent.com/105176726/185237392-5a30553b-132c-4fa4-b4b9-8c89b8e04af2.png)
+![image](https://user-images.githubusercontent.com/105176726/197099781-083cc189-207a-4f4c-b829-38c523a7457f.png)
+
+
 ## August 20-27
 Put the code in for the show info for book and person that prints out what is in the txt files. Made a new class so the GUI can run. When it ran it came to an error that it couldn't find symbol.
 
