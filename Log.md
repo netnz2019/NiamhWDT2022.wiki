@@ -95,6 +95,8 @@ When the lending method runs it would add the book id to the person map even if 
 
 ![image](https://user-images.githubusercontent.com/105176726/190506411-93d4f17b-5b46-4a69-a668-d248c69bf67b.png)
 ![image](https://user-images.githubusercontent.com/105176726/190526113-f0b6e125-d070-41f7-8834-69a65cc55674.png)
+![image](https://user-images.githubusercontent.com/105176726/197098686-cb9ac97f-605c-4156-ba09-ef265db33a6a.png)
+
 
 ### StakeHolder
 - The outputs from the GUI like show book or person doesnt print onto the GUI but rather the program output. Make it so that it prints onto the GUI
