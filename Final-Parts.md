@@ -9,7 +9,7 @@ Usability is about how easy it is to use the program. Are the users familiar wit
 ## Functionality 
 Functionality is about how well the program works well for its purpose and if it is relevant to the target audience. This is important as having a program doing something that it wasn't intended to do can change the function. The purpose of the program is to store and add books and people and take this data to lend books out to a person. My program only lets the user lend books out that are in the text file as well to a valid person. When adding the data to the file the user has limits such as the ISBN has to be 13 digits only. My stakeholder wanted the program to be able to lend books out to people that have been stored in a file. I made sure that my program can lend and return books out to people and show what is stored in the text files. 
 
-## Final Discussion
+# Final Discussion
 When doing this project using netbeans was helpful as it was easy to use and the functions such as the GUI maker. It has the ability to make GUIs easily with being able to see what was going where and was going to look like. Netbeans being on the desktop was helpful because it wasn't stored on the internet which meant that I could work on the project while being offline.
 Github was very helpful as it has the ability to store the code from netbeans that if t
 
