@@ -149,6 +149,7 @@ When the user is lending and returning the books they can only enter digits, so 
 
 From stakeholder feedback have added in when you add a person that when the data for both first and last name is valid (between 1-50 and letters only) that it makes the first letter of both an uppercase.
 
+![image](https://user-images.githubusercontent.com/105176726/197701070-43d9ee25-32ab-4312-951e-a04662b32e73.png)
 ![image](https://user-images.githubusercontent.com/105176726/197096507-5a5d1589-bdd2-4601-a13e-1df78c1dfd24.png)
 
 ### StakeHolder
